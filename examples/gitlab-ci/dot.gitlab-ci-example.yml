@@ -153,7 +153,7 @@ Push:
       fi
     # Pre-fill docker images to use locally with authenticated requests:
     - docker login -u $DH_REGISTRY_USER -p $DH_REGISTRY_PASSWORD
-    - docker pull 'coremedia/java-application-base:2.1-cm-17.0-corretto-jre'
+    - docker pull 'java-application-base:3.1-cm-21.0-corretto-jre'
     #
     # studio client has to be build separately
     - cd apps/studio-client
