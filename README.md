@@ -58,7 +58,7 @@ CMCC-10-2004 and so on.
 * `2406` is the current release to work with CMCC-12.
 * `2512` is the current release to work with CMCC-13.
 
-The latest Tag works with - at least again - CMCC-13-2512.0.
+The latest Tag works with - at least again - CMCC-13-2512.2.
 
 Unpublished, daily builds are available from the [Codeberg][codeberg] and
 [GitLab][gitlab] project registries. [GitHub][github] might receive updates.
@@ -144,13 +144,13 @@ docker build -t <myname> .
 So, for the current version, this is
 
 ```
-docker build -t provocon/coremedia-build:2512.1 .
+docker build -t provocon/coremedia-build:2512.2 .
 docker build -t provocon/coremedia-build:2512 .
 docker build -t provocon/coremedia-build:latest .
 ```
 
 ```
-docker push provocon/coremedia-build:2512.1
+docker push provocon/coremedia-build:2512.2
 docker push provocon/coremedia-build:2512
 docker push provocon/coremedia-build:latest
 ```

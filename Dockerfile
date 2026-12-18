@@ -14,13 +14,13 @@
 # limitations under the License.
 #
 # https://github.com/docker-library/docker/blob/30d7b9bf7663c96fcd888bd75e9aaa547a808a23/20.10/Dockerfile
-FROM docker:29.4
+FROM docker:29.10
 
-ARG MAVEN_VERSION=3.9.15
-ARG MAVEN_SHA=33d81e0ec785f0207e3e5e3ffb61863e1dca5784c15ac3fb5ff105f69cffbea484eb8d473ea60467a63f7b0570eef8622f2fed8eee96acbe668aa313391cddb3
+ARG MAVEN_VERSION=3.10.3
+ARG MAVEN_SHA=7d3df2acfb4fd2a6e0e2bd19509e336484cc7c205e6c26bdba4cf5656a6513ee64d97e8de0350eb484b8e905c9b4b0058b9a14086293fed788599b593a3c16ff
 ARG USER_HOME_DIR="/root"
 ARG MAVEN_BASE=https://archive.apache.org/dist/maven/maven-3/$MAVEN_VERSION/binaries/apache-maven
-ARG PNPM_VERSION=10.33.0
+ARG PNPM_VERSION=11.29.1
 ARG MAINTAINER='PROVOCON https://codeberg.org/provocon'
 
 LABEL maintainer="$MAINTAINER"
